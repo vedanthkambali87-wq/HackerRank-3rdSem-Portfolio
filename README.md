@@ -31,8 +31,8 @@ On Windows PowerShell, run `.\\solve.exe` instead of `./solve` after compiling w
 
 ## Accepted screenshots and badges
 
-Place actual submission screenshots under [evidence/](evidence/README.md) and link them here. All five submissions are confirmed by screenshots provided in the conversation. The **3-Star HackerRank badge is not yet verified**. The latest screenshot shows a 1-Star Problem Solving badge at 41/100 points (59 more needed for 2 Stars). Upload a screenshot showing at least a 3-Star badge once earned.
+Place actual submission screenshots under [evidence/](evidence/README.md) and link them here. All five submissions are confirmed by screenshots provided in the conversation. The **3-Star (Silver) Problem Solving badge has been verified** from the profile screenshot shared on December 17, 2026. The screenshot still needs to be uploaded to this repository's `evidence/` folder and linked here.
 
 ## Report
 
-A two-page PDF report with the repository link, real HackerRank profile URL and approximately 200-word reflection is required. It remains pending until the profile link and final evidence are provided.
+A two-page PDF report with the repository link, real HackerRank profile URL and approximately 200-word reflection is required. The profile URL is included above. Final report and evidence upload remain pending.
