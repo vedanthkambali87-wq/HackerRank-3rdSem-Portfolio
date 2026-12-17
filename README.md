@@ -4,7 +4,7 @@
 **Language:** C  
 **GitHub repository:** https://github.com/vedanthkambali87-wq/HackerRank-3rdSem-Portfolio
 
-**HackerRank profile:** _Pending — add your actual public profile URL._
+**HackerRank profile:** https://www.hackerrank.com/profile/vedanthkambali87
 
 ## Problems and commented C code
 
