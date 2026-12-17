@@ -12,9 +12,9 @@
 |---|---|---|---|---|---|
 | 1 | [Solve Me First](https://www.hackerrank.com/challenges/solve-me-first/problem) | [solution.c](01-Solve-Me-First/solution.c) | O(1) | O(1) | Accepted screenshot supplied; repo upload pending |
 | 2 | [Simple Array Sum](https://www.hackerrank.com/challenges/simple-array-sum/problem) | [solution.c](02-Simple-Array-Sum/solution.c) | O(n) | O(n) including input array | Accepted screenshot supplied; repo upload pending |
-| 3 | [Compare the Triplets](https://www.hackerrank.com/challenges/compare-the-triplets/problem) | [solution.c](03-Compare-the-Triplets/solution.c) | O(1) | O(1) | Submission not yet verified |
+| 3 | [Compare the Triplets](https://www.hackerrank.com/challenges/compare-the-triplets/problem) | [solution.c](03-Compare-the-Triplets/solution.c) | O(1) | O(1) | Accepted screenshot supplied; repo upload pending |
 | 4 | [A Very Big Sum](https://www.hackerrank.com/challenges/a-very-big-sum/problem) | [solution.c](04-A-Very-Big-Sum/solution.c) | O(n) | O(1) | Accepted screenshot supplied; repo upload pending |
-| 5 | [Diagonal Difference](https://www.hackerrank.com/challenges/diagonal-difference/problem) | [solution.c](05-Diagonal-Difference/solution.c) | O(n²) | O(n²) including matrix | Submission not yet verified |
+| 5 | [Diagonal Difference](https://www.hackerrank.com/challenges/diagonal-difference/problem) | [solution.c](05-Diagonal-Difference/solution.c) | O(n²) | O(n²) including matrix | Accepted screenshot supplied; repo upload pending |
 
 The time complexity for Diagonal Difference includes matrix input; the diagonal calculation alone is O(n). All files are standalone C programs and contain comments.
 
@@ -31,7 +31,7 @@ On Windows PowerShell, run `.\\solve.exe` instead of `./solve` after compiling w
 
 ## Accepted screenshots and badges
 
-Place actual submission screenshots under [evidence/](evidence/README.md) and link them here. The **3-Star HackerRank badge is not yet verified**. Upload a screenshot showing at least a 3-Star badge once earned.
+Place actual submission screenshots under [evidence/](evidence/README.md) and link them here. All five submissions are confirmed by screenshots provided in the conversation. The **3-Star HackerRank badge is not yet verified**. The latest screenshot shows a 1-Star Problem Solving badge at 41/100 points (59 more needed for 2 Stars). Upload a screenshot showing at least a 3-Star badge once earned.
 
 ## Report
 
